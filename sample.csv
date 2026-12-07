@@ -1,0 +1,51 @@
+name,ecosystem,category,org,year,updated,repo,source
+abstract-ns,Cargo,Asynchronous,tailhook,2016,2018-02-19,https://github.com/tailhook/abstract-ns,https://crates.io/crates/abstract-ns
+acktor-ipc-proto,Cargo,Asynchronous,asymmetry,2026,2026-05-09,https://github.com/asymmetry/acktor,https://crates.io/crates/acktor-ipc-proto
+active-rpc-core,Cargo,Asynchronous,Active Official,2026,2026-10-29,https://github.com/Active-Official/active-rpc,https://crates.io/crates/active-rpc-core
+active-rpc-transport,Cargo,Asynchronous,Active Official,2026,2026-10-29,https://github.com/Active-Official/active-rpc,https://crates.io/crates/active-rpc-transport
+actix-daemon-utils,Cargo,Asynchronous,aoyagikouhei,2020,2022-03-31,https://github.com/aoyagikouhei/actix-daemon-utils-rs,https://crates.io/crates/actix-daemon-utils
+actix-rt,Cargo,Asynchronous,actix,2018,2026-11-16,https://github.com/actix/actix-net/tree/main/actix-rt,https://crates.io/crates/actix-rt
+actori,Cargo,Asynchronous,actori,2020,2020-01-20,https://github.com/actori/actori.git,https://crates.io/crates/actori
+actori-testing,Cargo,Asynchronous,actori,2020,2020-01-19,https://github.com/actori/actori-net.git,https://crates.io/crates/actori-testing
+adk-site,Cargo,Asynchronous,zavora ai,2026,2026-11-30,https://github.com/zavora-ai/adk-rust,https://crates.io/crates/adk-site
+aerosocket,Cargo,Asynchronous,quefep,2025,2026-02-19,https://codeberg.org/quefep/AeroSocket,https://crates.io/crates/aerosocket
+af-docs-store,Cargo,Asynchronous,JingYeoh,2026,2026-10-09,https://github.com/JingYeoh/agent-factory,https://crates.io/crates/af-docs-store
+af-skills,Cargo,Asynchronous,JingYeoh,2026,2026-10-09,https://github.com/JingYeoh/agent-factory,https://crates.io/crates/af-skills
+af-transports,Cargo,Asynchronous,JingYeoh,2026,2026-10-09,https://github.com/JingYeoh/agent-factory,https://crates.io/crates/af-transports
+agent-core-temp,Cargo,Asynchronous,d87skg,2026,2026-03-11,https://github.com/d87skg/agent-core-temp,https://crates.io/crates/agent-core-temp
+agentscope-durable-sqlite,Cargo,Asynchronous,Endlessworld,2026,2026-12-05,https://github.com/Endlessworld/agentscope-rust,https://crates.io/crates/agentscope-durable-sqlite
+agentscope-durable-worker,Cargo,Asynchronous,Endlessworld,2026,2026-12-05,https://github.com/Endlessworld/agentscope-rust,https://crates.io/crates/agentscope-durable-worker
+agentscope-extensions-chat-completions-web,Cargo,Asynchronous,Endlessworld,2026,2026-12-05,https://github.com/Endlessworld/agentscope-rust,https://crates.io/crates/agentscope-extensions-chat-completions-web
+agentscope-extensions-studio,Cargo,Asynchronous,Endlessworld,2026,2026-12-05,https://github.com/Endlessworld/agentscope-rust,https://crates.io/crates/agentscope-extensions-studio
+agility-macros,Cargo,Asynchronous,ICmd dev,2025,2025-11-04,https://github.com/ICmd-dev/agility,https://crates.io/crates/agility-macros
+aidaemon-client-gateway,Cargo,Asynchronous,davo20019,2026,2026-12-04,https://github.com/davo20019/aidaemon,https://crates.io/crates/aidaemon-client-gateway
+aidaemon-remote,Cargo,Asynchronous,davo20019,2026,2026-12-04,https://github.com/davo20019/aidaemon,https://crates.io/crates/aidaemon-remote
+aidaemon-surfaces,Cargo,Asynchronous,davo20019,2026,2026-12-04,https://github.com/davo20019/aidaemon,https://crates.io/crates/aidaemon-surfaces
+aimdb-tokio-adapter,Cargo,Asynchronous,aimdb dev,2025,2026-11-03,https://github.com/aimdb-dev/aimdb,https://crates.io/crates/aimdb-tokio-adapter
+aion-store,Cargo,Asynchronous,ablative io,2026,2026-09-18,https://github.com/ablative-io/aion,https://crates.io/crates/aion-store
+alice-realtime,Cargo,Asynchronous,ext sakamoro,2026,2026-09-14,https://github.com/ext-sakamoro/ALICE-Realtime,https://crates.io/crates/alice-realtime
+alkstore,Cargo,Asynchronous,,2026,2026-12-04,https://git.alk.dev/alkdev/alkstore,https://crates.io/crates/alkstore
+anapaya-quinn,Cargo,Asynchronous,quinn rs,2025,2025-12-05,https://github.com/quinn-rs/quinn,https://crates.io/crates/anapaya-quinn
+another-rxrust,Cargo,Asynchronous,CODIANZ,2023,2024-03-26,https://github.com/CODIANZ/another-rxrust,https://crates.io/crates/another-rxrust
+ant-libp2p-dns,Cargo,Asynchronous,maidsafe,2024,2024-12-10,https://github.com/maidsafe/ant-rust-libp2p,https://crates.io/crates/ant-libp2p-dns
+ant-libp2p-memory-connection-limits,Cargo,Asynchronous,maidsafe,2024,2024-12-10,https://github.com/maidsafe/ant-rust-libp2p,https://crates.io/crates/ant-libp2p-memory-connection-limits
+apalis-sql,Cargo,Asynchronous,apalis dev,2021,2026-05-06,https://github.com/apalis-dev/apalis,https://crates.io/crates/apalis-sql
+app-agent,Cargo,Asynchronous,earlye,2026,2026-10-25,https://github.com/earlye/eaux,https://crates.io/crates/app-agent
+arcature-mail,Cargo,Asynchronous,ArcatureLabs,2026,2026-08-18,https://github.com/ArcatureLabs/Arcature,https://crates.io/crates/arcature-mail
+armature-queue,Cargo,Asynchronous,quinnjr,2025,2026-12-04,https://github.com/quinnjr/armature-queue,https://crates.io/crates/armature-queue
+async-defer,Cargo,Asynchronous,NathanRoyer,2024,2024-06-24,https://github.com/NathanRoyer/async-defer,https://crates.io/crates/async-defer
+async-duplex-channel,Cargo,Asynchronous,malyjacob,2025,2025-03-06,https://github.com/malyjacob/async-duplex-channel,https://crates.io/crates/async-duplex-channel
+async-global-executor,Cargo,Asynchronous,Keruspe,2020,2025-02-26,https://github.com/Keruspe/async-global-executor,https://crates.io/crates/async-global-executor
+async-graphql,Cargo,Asynchronous,async graphql,2020,2026-04-21,https://github.com/async-graphql/async-graphql,https://crates.io/crates/async-graphql
+async-graphql-wasm-value,Cargo,Asynchronous,code input,2025,2025-11-27,https://github.com/code-input/async-graphql-wasm,https://crates.io/crates/async-graphql-wasm-value
+async-http1-lite,Cargo,Asynchronous,bk rs,2020,2023-02-21,https://github.com/bk-rs/http1-rs,https://crates.io/crates/async-http1-lite
+async-pidfd-next,Cargo,Asynchronous,MaxVerevkin,2024,2024-07-03,https://github.com/MaxVerevkin/async-pidfd,https://crates.io/crates/async-pidfd-next
+async-reactor-trait,Cargo,Asynchronous,amqp rs,2020,2025-08-22,https://github.com/amqp-rs/reactor-trait,https://crates.io/crates/async-reactor-trait
+async-reify-macros,Cargo,Asynchronous,joshburgess,2026,2026-04-28,https://github.com/joshburgess/reify-reflect,https://crates.io/crates/async-reify-macros
+async-result,Cargo,Asynchronous,Heap Hop,2024,2024-05-31,https://github.com/Heap-Hop/async-result,https://crates.io/crates/async-result
+async-trait-nostd,Cargo,Asynchronous,RoxyOS,2026,2026-05-10,https://github.com/RoxyOS/async-trait-nostd,https://crates.io/crates/async-trait-nostd
+async-transport,Cargo,Asynchronous,retty io,2023,2024-03-07,https://github.com/retty-io/async-transport,https://crates.io/crates/async-transport
+atomr-agents-avatar-provider-audio2face,Cargo,Asynchronous,rustakka,2026,2026-06-08,https://github.com/rustakka/atomr-agents,https://crates.io/crates/atomr-agents-avatar-provider-audio2face
+atomr-agents-coding-cli-harness,Cargo,Asynchronous,rustakka,2026,2026-06-09,https://github.com/rustakka/atomr-agents,https://crates.io/crates/atomr-agents-coding-cli-harness
+atomr-agents-embed,Cargo,Asynchronous,rustakka,2026,2026-06-08,https://github.com/rustakka/atomr-agents,https://crates.io/crates/atomr-agents-embed
+atomr-agents-org,Cargo,Asynchronous,rustakka,2026,2026-06-08,https://github.com/rustakka/atomr-agents,https://crates.io/crates/atomr-agents-org
